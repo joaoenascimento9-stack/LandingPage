@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <title>SESI Mirandópolis</title>
+    <style>
+        /* Define um tamanho fixo para as imagens do carrossel não quebrarem o layout */
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover; /* Corta a imagem suavemente para não distorcer */
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Bem Vindo ao SESI Mirandópolis</h1>
+        
+        <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner rounded shadow">
+                
+                <div class="carousel-item active">
+                    <img src="https://i.pinimg.com/736x/ad/87/88/ad8788deb3b8861c4d62ebbc7cbe0305.jpg" class="d-block w-100" alt="Imagem 1 do SESI">
+                </div>
+                
+                <div class="carousel-item">
+                    <img src="https://i.pinimg.com/736x/b3/16/fb/b316fbeaacb09c10cb77f88631cbd55c.jpg" class="d-block w-100" alt="Imagem 2 do SESI">
+                </div>
+                
+                <div class="carousel-item">
+                    <img src="https://i.pinimg.com/736x/2a/f4/39/2af439bb7172c5eade48578570eb8042.jpg" class="d-block w-100" alt="Imagem 3 do SESI">
+                </div>
+                
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </div>
+        </div>
+</body>
+</html>
